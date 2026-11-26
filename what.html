@@ -91,7 +91,7 @@
 
       <!-- Section 2: 5 Types of Gyan (link to next page) -->
       <div class="side-item" id="sideItem2">
-        <div class="side-tab" onclick="window.location.href = './types.html'">
+        <div class="side-tab" onclick="goWithTopicSound('./types.html')">
           <div class="side-circle">2</div>
           <span class="side-label english">5 Types of Gyan</span>
           <span class="side-label hindi">ज्ञान के 5 प्रकार</span>
@@ -116,6 +116,7 @@
           div.className = "swiper-slide";
           if (s.type === "video") {
             var v = document.createElement("video");
+            v.preload = wrapper.children.length === 0 ? "auto" : "none";
             v.src = s.src;
             v.muted = true;
             v.loop = true;
@@ -168,6 +169,7 @@
             .querySelectorAll(".swiper-slide video")
             .forEach(function (v, i) {
               if (i === index) {
+                v.preload = "auto";
                 v.play();
               } else {
                 v.pause();

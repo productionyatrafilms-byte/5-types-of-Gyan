@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pranam – 5 Types of Gyan</title>
+    <link rel="stylesheet" href="./css/style.css?v=2" />
+    <link rel="stylesheet" href="./css/pranam.css?v=1" />
+  </head>
+  <body id="body">
+    <!-- Language Selector -->
+    <div id="langSelect">
+      <div id="language">
+        <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English" /><span>E</span></label>
+        <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi" /><span>H</span></label>
+        <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati" /><span>G</span></label>
+      </div>
+    </div>
+
+    <!-- Back (to 5 Types of Gyan) -->
+    <a href="./types.html" class="pranam-home-btn page-back-btn" aria-label="Back">
+      <img src="./assets/images/home button.png" alt="home" />
+    </a>
+
+    <div class="pranam-container">
+      <div class="pranam-img">
+        <div class="pranam-video">
+          <video src="./assets/videos/pranam.mp4" preload="auto" autoplay muted loop playsinline></video>
+        </div>
+        <span class="pranam-title">
+          <span class="english">Pranam</span>
+          <span class="hindi">प्रणाम</span>
+          <span class="gujrati">પ્રણામ</span>
+        </span>
+        <img src="./assets/images/pranam-img.png" alt="" />
+      </div>
+      <a href="./index.html" class="home-btn-1">
+        <span class="home-btn-1-label">
+          <span class="english">Home</span>
+          <span class="hindi">होम</span>
+          <span class="gujrati">ઘર</span>
+        </span>
+        <img src="./assets/images/home-btn-1.png" alt="" />
+      </a>
+    </div>
+
+    <script src="./js/jquery-3.7.1.js"></script>
+    <script src="./js/custom.js"></script>
+    <script src="./js/pranam.js"></script>
+  </body>
+</html>

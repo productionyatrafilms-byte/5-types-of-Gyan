@@ -77,10 +77,6 @@
     </p>
   </div>
 
-  <!-- Home Button [left-corner] -->
-  <a href="./home.html" class="home-btn left-corners" id="homeBtn">
-    <img src="./assets/images/home button.png" alt="home" />
-  </a>
 
   <script src="./js/jquery-3.7.1.js"></script>
   <script src="./js/custom.js"></script>
@@ -98,19 +94,19 @@
       setState(1);
     }, 800);
 
-    // Click head in state 1 → state 2
-    document.getElementById('headChar').addEventListener('click', function () {
-      if (state === 1) setState(2);
-    });
+    // State 1 → state 2 also plays on page load (no click needed)
+    setTimeout(function () {
+      setState(2);
+    }, 2000);
 
     // Bubble left → What is Gyan?
     document.getElementById('bubbleLeft').addEventListener('click', function () {
-      window.location.href = './what.html';
+      goWithTopicSound('./what.html');
     });
 
     // Bubble right → 5 Types of Gyan
     document.getElementById('bubbleRight').addEventListener('click', function () {
-      window.location.href = './types.html';
+      goWithTopicSound('./types.html');
     });
   </script>
 

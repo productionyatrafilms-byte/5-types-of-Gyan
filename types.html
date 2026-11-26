@@ -73,10 +73,20 @@
       <p class="types-pill-text" id="typesPillText"></p>
     </div>
 
+    <!-- Link to Pranam (visible on the last slide) -->
+    <a href="./pranam.html" class="pranam-link" id="pranamLink">
+      <img class="pranam-link-image" src="./assets/images/arowAsset.png" alt="" />
+      <span class="pranam-link-text">
+        <span class="english">Pranam</span>
+        <span class="hindi">प्रणाम</span>
+        <span class="gujrati">પ્રણામ</span>
+      </span>
+    </a>
+
     <!-- Side Panel -->
     <div class="side-panel">
       <div class="side-item" id="sideItem1">
-        <div class="side-tab" onclick="window.location.href = './what.html'">
+        <div class="side-tab" onclick="goWithTopicSound('./what.html')">
           <div class="side-circle">1</div>
           <span class="side-label english">What is Gyan?</span>
           <span class="side-label hindi">ज्ञान क्या है?</span>
@@ -108,6 +118,7 @@
           div.className = "swiper-slide";
           div.setAttribute("data-type", s.type);
           var v = document.createElement("video");
+          v.preload = wrapper.children.length === 0 ? "auto" : "none";
           v.src = s.src;
           v.muted = true;
           v.loop = true;
@@ -137,12 +148,14 @@
         }
 
         function updateSlide(index) {
+          document.body.classList.toggle("is-last-slide", typesSwiper.isEnd);
           updateTitle(getActiveType(index));
           updatePill(index);
           document
             .querySelectorAll(".swiper-slide video")
             .forEach(function (v, i) {
               if (i === index) {
+                v.preload = "auto";
                 v.play();
               } else {
                 v.pause();
