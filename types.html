@@ -6,7 +6,7 @@
     <title>5 Types of Gyan</title>
     <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
     <link rel="stylesheet" href="./css/style.css?v=2" />
-    <link rel="stylesheet" href="./css/types.css?v=3" />
+    <link rel="stylesheet" href="./css/types.css?v=4" />
   </head>
   <body id="body">
     <!-- Language Selector -->
@@ -52,6 +52,9 @@
 
     <!-- Decorative border frame -->
     <div class="types-frame-border"></div>
+
+    <!-- Type buttons (built from data.js) — jump to the first slide of each type -->
+    <div class="type-pills" id="typePills"></div>
 
     <!-- Prev Arrow -->
     <button class="types-prev" id="typesPrev" aria-label="Previous slide">
@@ -134,6 +137,28 @@
           el.setAttribute("data-lang", slideLang);
         }
 
+        // Left-hand type buttons
+        var pillsEl = document.getElementById("typePills");
+        typesData.types.forEach(function (t, i) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "type-pill";
+          b.addEventListener("click", function () {
+            if (typeof playTopicSound === "function") playTopicSound();
+            typesSwiper.slideTo(t.firstSlide);
+          });
+          pillsEl.appendChild(b);
+        });
+
+        function updatePills(typeIndex) {
+          typesData.types.forEach(function (t, i) {
+            var b = pillsEl.children[i];
+            b.textContent = t[slideLang] || t.english;
+            b.setAttribute("data-lang", slideLang);
+            b.classList.toggle("active", i === typeIndex);
+          });
+        }
+
         function getActiveType(index) {
           var slide = typesData.slides[index];
           return slide ? slide.type : 0;
@@ -154,6 +179,7 @@
           document.getElementById("typesNext").style.visibility =
             typesSwiper.isEnd ? "hidden" : "visible";
           updateTitle(getActiveType(index));
+          updatePills(getActiveType(index));
           updatePill(index);
           document
             .querySelectorAll(".swiper-slide video")
@@ -199,6 +225,7 @@
           var map = { English: "english", Hindi: "hindi", Gujrati: "gujrati" };
           slideLang = map[lang] || "english";
           updateTitle(getActiveType(typesSwiper.activeIndex));
+          updatePills(getActiveType(typesSwiper.activeIndex));
           updatePill(typesSwiper.activeIndex);
         };
 

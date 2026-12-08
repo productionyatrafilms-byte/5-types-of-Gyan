@@ -116,6 +116,47 @@ body {
   display: block;
 }
 
+/* ── Type buttons (left) — per Figma: white→lavender pills, active one yellow ── */
+.type-pills {
+  position: absolute;
+  left: 3.4%;
+  top: 35.2%;
+  width: 14.5%;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+}
+
+.type-pill {
+  /* sized in vw so it scales with the 16:9 frame */
+  height: 2.9vw;
+  margin-bottom: 1.4vw;
+  padding: 0 0.6vw;
+  border: 0.15vw solid #a1cafe;
+  border-radius: 2vw;
+  background: linear-gradient(180deg, #ffffff 35%, #d9d4f2 100%);
+  box-shadow: 0 0.2vw 0.25vw rgba(0, 0, 0, 0.25);
+  font-family: "Baloo 2", cursive;
+  font-size: 1.05vw;
+  font-weight: 700;
+  color: #7a7a85;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.type-pill:hover {
+  transform: scale(1.04);
+}
+
+.type-pill.active {
+  background: linear-gradient(180deg, #fff98a 30%, #ffe51f 100%);
+  border-color: #ffe51f;
+  color: #6b5a00;
+}
+
 /* ── Prev / Next Arrows ── */
 .types-prev,
 .types-next {
