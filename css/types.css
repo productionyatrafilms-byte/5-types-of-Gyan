@@ -65,6 +65,8 @@ body {
 .types-title[data-lang="hindi"],
 .types-title[data-lang="gujrati"] {
   font-weight: 800;
+  /* taller Devanagari/Gujarati glyphs sit tight against the box — add space from the top */
+  padding-top: 0.9vw;
 }
 
 /* ── Decorative border frame ── */
