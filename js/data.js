@@ -14,10 +14,10 @@ var whatData = {
       type: "video",
       text: {
         english:
-          "Knowledge means power to know. It is the natural light of inner soul",
+          "Gyan (Knowledge) is the power to know. It is the natural light of the soul.",
         hindi:
-          "ज्ञान का अर्थ है जानने की शक्ति. यह अंतरात्मा का स्वाभाविक प्रकाश होता है",
-        gujrati: "જ્ઞાન એટલે જાણવાની શક્તિ. તે આત્માનો કુદરતી પ્રકાશ હોય છે",
+          "ज्ञान का अर्थ है जानने की शक्ति। यह आत्मा का स्वाभाविक प्रकाश है।",
+        gujrati: "જ્ઞાન એટલે જાણવાની શક્તિ. તે આત્માનો સ્વાભાવિક પ્રકાશ છે.",
       },
     },
     {
@@ -25,20 +25,21 @@ var whatData = {
       type: "video",
       text: {
         english:
-          "Gyan helps us to Feel, Taste, Speak, Smell, See, Hear, Think, Remember etc.",
+          "Gyan enables us to touch, taste, speak, smell, see, hear, think, remember, and more.",
         hindi:
-          "ज्ञान हमें स्पर्श, स्वाद, बोलने, सूँघने, देखने, सुनने, सोचने, याद रखने आदि में मदद करता है",
+          "ज्ञान हमें स्पर्श करने, स्वाद लेने, बोलने, सूँघने, देखने, सुनने, सोचने, याद रखने आदि में सहायता करता है।",
         gujrati:
-          "જ્ઞાન આપણને સ્પર્શ, સ્વાદ, બોલવા, સુંઘવા, જોવા, સાંભળવા, વિચારવા, યાદ રાખવા વગેરેમાં મદદ કરે છે",
+          "જ્ઞાન આપણને સ્પર્શ કરવા, સ્વાદ લેવા, બોલવા, સૂંઘવા, જોવા, સાંભળવા, વિચારવા, યાદ રાખવા વગેરેમાં મદદ કરે છે.",
       },
     },
     {
       src: "./assets/images/what/3.mp4",
       type: "video",
       text: {
-        english: "According to Jainism, There are 5 different types of Gyan",
-        hindi: "जैन धर्म के अनुसार ज्ञान के 5 विभिन्न प्रकार होते हैं",
-        gujrati: "જૈન ધર્મ અનુસાર 5 પ્રકારના જ્ઞાન છે",
+        english:
+          "According to Jainism, there are five different types of Gyan (Knowledge).",
+        hindi: "जैन धर्म के अनुसार ज्ञान के पाँच विभिन्न प्रकार होते हैं।",
+        gujrati: "જૈન ધર્મ અનુસાર જ્ઞાનના પાંચ વિવિધ પ્રકાર છે.",
       },
     },
     {
@@ -46,11 +47,11 @@ var whatData = {
       type: "video",
       text: {
         english:
-          "All living beings whether small or big have at least 2 Gyan namely ‘Matigyan’ & ‘Shrutgyan’",
+          "All living beings, whether small or big, possess at least two types of Gyan, namely ‘Matigyan’ and ‘Shrutgyan’.",
         hindi:
-          "सभी सूक्ष्म और बड़े जीवों को ‘मतिज्ञान’ और ‘श्रुतज्ञान’ नामक २ ज्ञान अवश्य होते हैं",
+          "सभी छोटे और बड़े जीवों में ‘मतिज्ञान’ और ‘श्रुतज्ञान’ नामक कम-से-कम दो ज्ञान अवश्य होते हैं।",
         gujrati:
-          "નાના હોય કે મોટા, તમામ જીવોમાં ઓછામાં ઓછા 2 જ્ઞાન હોય છે 'મતિજ્ઞાન' અને 'શ્રુતજ્ઞાન'",
+          "નાના હોય કે મોટા, તમામ જીવોમાં ઓછામાં ઓછાં 2 જ્ઞાન અવશ્ય હોય છે - 'મતિજ્ઞાન' અને 'શ્રુતજ્ઞાન'.",
       },
     },
   ],
@@ -70,7 +71,7 @@ var typesData = {
     {
       english: "2. Shrutgyan",
       hindi: "2. श्रुतज्ञान",
-      gujrati: "2. શ્રુતજ્ઞાન ",
+      gujrati: "2. શ્રુતજ્ઞાન",
       firstSlide: 2,
     },
     {
@@ -80,8 +81,8 @@ var typesData = {
       firstSlide: 4,
     },
     {
-      english: "4. Manahparyavgyan",
-      hindi: "4. मनःपर्यव ज्ञान",
+      english: "4.Manahparyavgyan",
+      hindi: "4. मनःपर्यवज्ञान",
       gujrati: "4. મનઃપર્યવજ્ઞાન",
       firstSlide: 9,
     },
@@ -100,11 +101,11 @@ var typesData = {
       type: 0,
       text: {
         english:
-          "The Knowledge we get with the help of 5 senses & mind is called Matigyan.",
+          "The Gyan (Knowledge) we gain through the five senses and the mind is called Matigyan.",
         hindi:
-          "पांच इंद्रियों और मन से जो ज्ञान प्राप्त होता है, उसे मतिज्ञान कहते हैं।",
+          "पाँच इंद्रियों और मन के माध्यम से जो ज्ञान प्राप्त होता है, उसे मतिज्ञान कहते हैं।",
         gujrati:
-          "પાંચ ઇન્દ્રિયો અને મગજ દ્વારા પ્રાપ્ત થતા જ્ઞાનને મતિજ્ઞાન કહેવાય છે.",
+          "પાંચ ઇન્દ્રિયો અને મન દ્વારા પ્રાપ્ત થતા જ્ઞાનને મતિજ્ઞાન કહેવાય છે.",
       },
     },
     {
@@ -112,11 +113,11 @@ var typesData = {
       type: 0,
       text: {
         english:
-          "Ex. We can Feel, Taste, Speak, Smell, See, Hear & Think due to Matigyan",
+          "Ex. : We can touch, taste, speak, smell, see, hear, and think because of Matigyan.",
         hindi:
-          "उदा. मतिज्ञान हमें स्पर्श, स्वाद, बोलने, सूँघने, देखने, सुनने, सोचने में मदद करता है।",
+          "उदा. मतिज्ञान हमें स्पर्श, स्वाद, बोलने, सूँघने, देखने, सुनने, और सोचने में मदद करता है।",
         gujrati:
-          "ઉદા. મતિજ્ઞાન આપણને સ્પર્શ, સ્વાદ, બોલવા, સુંઘવા, જોવા, સાંભળવા, વિચારવામાં મદદ કરે છે",
+          "ઉદા. મતિજ્ઞાન આપણને સ્પર્શ, સ્વાદ, બોલવા, સુંઘવા, જોવા, સાંભળવા અને વિચારવામાં મદદ કરે",
       },
     },
 
@@ -126,11 +127,11 @@ var typesData = {
       type: 1,
       text: {
         english:
-          "The Knowledge acquired via words, symbols, gestures, scriptures etc. is called Shrutgyan.",
+          "The Gyan (Knowledge) acquired through words, symbols, gestures, scriptures, etc. is called Shrutgyan.",
         hindi:
-          "यह ज्ञान शब्द, आकार, हाव - भाव, पुस्तक - इत्यादि के माध्यम से प्राप्त होता है।",
+          "शब्दों, चिन्हों, हाव-भाव, धर्मग्रंथों आदि के माध्यम से प्राप्त होने वाले ज्ञान को श्रुतज्ञान कहते हैं।",
         gujrati:
-          "આ જ્ઞાન શબ્દ, ચિહ્નો, હાવભાવ, પુસ્તક વગેરે દ્વારા પ્રાપ્ત થાય છે",
+          "શબ્દો, ચિહ્નો, હાવભાવ, ધર્મગ્રંથો વગેરે દ્વારા પ્રાપ્ત થતા જ્ઞાનને શ્રુતજ્ઞાન કહેવાય છે.",
       },
     },
     {
@@ -140,9 +141,9 @@ var typesData = {
         english:
           "Eg: Shrutgyan is obtained by listening to Pravachans, Reading religious books etc.",
         hindi:
-          "श्रुतज्ञान प्रवचन सुनने और धार्मिक पुस्तकें पढ़ने आदि से प्राप्त होता है।",
+          "उदा. प्रवचन सुनने, धार्मिक पुस्तकें पढ़ने आदि से श्रुतज्ञान प्राप्त होता है।",
         gujrati:
-          "પ્રવચનો સાંભળીને, ધાર્મિક પુસ્તકો વાંચીને વગેરે થી શ્રુતજ્ઞાન પ્રાપ્ત થાય છે",
+          "ઉદા. પ્રવચનો સાંભળવાથી, ધાર્મિક પુસ્તકો વાંચવાથી વગેરે દ્વારા શ્રુતજ્ઞાન પ્રાપ્ત થાય છે.",
       },
     },
 
@@ -152,11 +153,11 @@ var typesData = {
       type: 2,
       text: {
         english:
-          "The knowledge of all tangible objects around us in a specific area or a specific time without the use of 5 senses and mind is called Avadhigyan.",
+          "The knowledge of all material objects within a specific area or at a specific time, without the use of the five senses and the mind is called Avadhigyan.",
         hindi:
-          "5 इंद्रियों और मन के बिना स्थान निश्चित या समय में हमारे इर्द - गिर्द दिखाई देने वाली सभी चीजों का ज्ञान अवधिज्ञान कहलाता है।",
+          "पाँच इंद्रियों और मन का उपयोग किए बिना, किसी निश्चित क्षेत्र या निश्चित समय में स्थित सभी रूपी वस्तुओं का ज्ञान अवधिज्ञान कहलाता है।",
         gujrati:
-          "5 ઇન્દ્રિયો અને મનનો ઉપયોગ કર્યા વિના ચોક્કસ વિસ્તારમાં અથવા ચોક્કસ સમયે આપણી આસપાસ જોવા મળતી તમામ વસ્તુઓનું જ્ઞાન",
+          "પાંચ ઇન્દ્રિયો અને મનનો ઉપયોગ કર્યા વિના, ચોક્કસ વિસ્તાર અથવા ચોક્કસ સમયની અંદર રહેલી તમામ રૂપી વસ્તુઓનું જ્ઞાન અવધિજ્ઞાન કહેવાય છે.",
       },
     },
     {
@@ -164,8 +165,8 @@ var typesData = {
       type: 2,
       text: {
         english: "Devtas and Narkis have Avadhigyan since birth.",
-        hindi: "देवताओं और नारकियों को अवधिज्ञान जन्म से ही होता है",
-        gujrati: "દેવતાઓ અને નારકીઓ જન્મથી જ અવધિજ્ઞાન ધરાવે છે",
+        hindi: "देवताओं और नारकियों को जन्म से ही अवधिज्ञान होता है।",
+        gujrati: "દેવતાઓ અને નારકીઓને જન્મથી જ અવધિજ્ઞાન હોય છે.",
       },
     },
     {
@@ -173,29 +174,31 @@ var typesData = {
       type: 2,
       text: {
         english:
-          "Avadhigyan of Manushya and Tiryanch is due to the removal of Karma",
+          "Avadhigyan of Manushya and Tiryanch is due to the destruction of karmas.",
         hindi:
           "मनुष्य और तिर्यंचों को अवधिज्ञान कर्मों के क्षय के कारण होता है।",
-        gujrati: "મનુષ્ય અને તિર્યંચનું અવધિજ્ઞાન કર્મોના નાશના કારણે થાય છે",
+        gujrati:
+          "મનુષ્ય અને તિર્યંચનું અવધિજ્ઞાન કર્મોના નાશના (ક્ષયના) કારણે થાય છે",
       },
     },
     {
       src: "./assets/images/types/3.3.mp4",
       type: 2,
       text: {
-        english: "Ex. We can predict what our mother will cook tomorrow",
-        hindi: "उदा. माँ कल खाने में क्या बनाने वाली है वह हमें पता चल सकता है",
+        english: "Ex. : We can know what our mother will cook tomorrow.",
+        hindi:
+          "उदा. : हमें पता चल सकता है कि माँ कल खाने में क्या बनाने वाली है।",
         gujrati:
-          "ઉદા. આવતી કાલે મમ્મી જમવામાં શું બનાવવાની છે તે આપણે જાણી શકીએ છીએ",
+          "ઉદા. : આવતી કાલે મમ્મી જમવામાં શું બનાવવાની છે તે આપણે જાણી શકીએ છીએ.",
       },
     },
     {
       src: "./assets/images/types/3.4.mp4",
       type: 2,
       text: {
-        english: "Ex. With Avadhigyan, one can see his or her next Bhav",
-        hindi: "उदाहरण – अवधिज्ञान के बल पर अपना अगला भव जाना जा सकता है",
-        gujrati: "ઉદા. અવધિજ્ઞાનથી વ્યક્તિ પોતાનો આગામી ભવ જોઈ શકે છે",
+        english: "Ex. : With Avadhigyan, a person can see their next Bhav.",
+        hindi: "उदा. : अवधिज्ञान के द्वारा अपना अगला भव देखा जा सकता है।",
+        gujrati: "ઉદા. : અવધિજ્ઞાનથી વ્યક્તિ પોતાનો આગામી ભવ જોઈ શકે છે",
       },
     },
 
@@ -204,9 +207,11 @@ var typesData = {
       src: "./assets/images/types/4.mp4",
       type: 3,
       text: {
-        english: "It is the ability of our soul to know the thoughts of others",
-        hindi: "यह आत्मा की दूसरों के मन के विचारों को जानने की क्षमता हैं",
-        gujrati: "આ જ્ઞાન, બીજાના મનના વિચારો જાણવાની આપણા આત્માની ક્ષમતા છે.",
+        english:
+          "It is the ability of our soul to know the thoughts of others.",
+        hindi:
+          "यह हमारी आत्मा की दूसरों के मन के विचारों को जानने की क्षमता है।",
+        gujrati: "આ આપણા આત્માની બીજાના મનના વિચારો જાણવાની ક્ષમતા છે.",
       },
     },
     {
@@ -214,7 +219,7 @@ var typesData = {
       type: 3,
       text: {
         english: "It is obtained only after taking Diksha.",
-        hindi: "यह ज्ञान दीक्षा लेने के बाद ही प्राप्त होता है।",
+        hindi: "यह ज्ञान केवल दीक्षा लेने के बाद ही प्राप्त होता है।",
         gujrati: "આ જ્ઞાન દીક્ષા લીધા પછી જ પ્રાપ્ત થાય છે.",
       },
     },
@@ -222,9 +227,10 @@ var typesData = {
       src: "./assets/images/types/4.2.mp4",
       type: 3,
       text: {
-        english: "Ex. We can anticipate what our friend is thinking",
-        hindi: "हमारा दोस्त क्या सोच रहा है, वह हमें पता चल सकता है।",
-        gujrati: "ઉદા. આપણો મિત્ર શું વિચારી રહ્યો છે તે આપણે જાણી શકીએ છીએ",
+        english: "Ex. : We can know what our friend is thinking.",
+        hindi: "उदा. : हमारा दोस्त क्या सोच रहा है, यह हमें पता चल सकता है।",
+        gujrati:
+          "ઉદા. :  આપણો મિત્ર શું વિચારી રહ્યો છે તે આપણે જાણી શકીએ છીએ.",
       },
     },
 
@@ -236,18 +242,18 @@ var typesData = {
         english:
           "Kevalgyan is complete Knowledge of past, present & future state of all Jeevs as well as tangible and intangible objects in the entire universe",
         hindi:
-          "केवलज्ञान पूरे ब्रह्मांड के सभी दृश्य और अदृश्य पदार्थों एवं सभी जीवों के भूत, वर्तमान एवं भविष्य का सम्पूर्ण ज्ञान होता है।",
+          "केवलज्ञान पूरे ब्रह्मांड के सभी रूपी और अरूपी पदार्थों एवं सभी जीवों के भूत, वर्तमान एवं भविष्य का सम्पूर्ण ज्ञान होता है।",
         gujrati:
-          "કેવલજ્ઞાન એ તમામ રુપી (દૃશ્યમાન) અને અરુપી (અદ્રશ્ય) પદાર્થો અને સમગ્ર વિશ્વના તમામ જીવોના ભૂતકાળ, વર્તમાન અને ભવિષ્યનું સંપૂર્ણ જ્ઞાન છે.",
+          "કેવળજ્ઞાન એ સમગ્ર વિશ્વના તમામ રૂપી અને અરૂપી પદાર્થો તેમજ તમામ જીવોના ભૂતકાળ, વર્તમાન અને ભવિષ્યનું સંપૂર્ણ જ્ઞાન છે.",
       },
     },
     {
       src: "./assets/images/types/5.1.mp4",
       type: 4,
       text: {
-        english: "Ex. We can view Devlok & Narak from here",
-        hindi: "उदा.देवलोक और नरक हम यहाँ से देख सकते हैं",
-        gujrati: "ઉદા.આપણે અહીંથી દેવલોક અને નરકને જોઈ શકીએ છીએ",
+        english: "Ex. We can view (see) Devlok & Narak from here.",
+        hindi: "उदा. हम यहाँ से देवलोक और नरक को देख सकते हैं।",
+        gujrati: "ઉદા.આપણે અહીંથી દેવલોક અને નરકને જોઈ શકીએ છીએ.",
       },
     },
     {
@@ -255,11 +261,11 @@ var typesData = {
       type: 4,
       text: {
         english:
-          "Ex. We can view the previous Bhavs (Lives) and foresee the future of every Jeev.",
+          "Ex. We can view (see) the previous Bhavs (lives) and  foresee the future of every Jeev.",
         hindi:
-          "उदा. हम प्रत्येक जीव के पिछले भव को देख सकते हैं और उनके भविष्य को जान सकते हैं।",
+          "उदा. हम प्रत्येक जीव के पिछले भवों को देख सकते हैं और उसके भविष्य को जान सकते हैं।",
         gujrati:
-          "ઉદા. આપણે દરેક જીવના પૂર્વ ભવો જાણી શકીએ છીએ અને એમના ભવિષ્યને જાણી શકીએ છીએ.",
+          "ઉદા. : આપણે દરેક જીવના પૂર્વ ભવો જોઈ શકીએ છીએ અને તેના ભવિષ્યને જાણી શકીએ છીએ.",
       },
     },
   ],
