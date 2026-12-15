@@ -165,6 +165,11 @@
         function updateSlide(index) {
           slideIndex = index;
           updatePillText();
+          // no previous arrow on the first slide, no next arrow on the last
+          document.getElementById("whatPrev").style.visibility =
+            index === 0 ? "hidden" : "visible";
+          document.getElementById("whatNext").style.visibility =
+            index === whatSwiper.slides.length - 1 ? "hidden" : "visible";
           document
             .querySelectorAll(".swiper-slide video")
             .forEach(function (v, i) {

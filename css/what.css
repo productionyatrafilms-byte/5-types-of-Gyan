@@ -100,10 +100,11 @@ body {
 .media-wrap {
   position: absolute;
   /* the video box: much taller (49.44% -> 60% of the page height) and wider (42.19% -> 48.5%), same centre point */
-  left: 27.11%;
-  top: 16%;
-  width: 48.5%;
-  height: 60%;
+  /* videos are 16:9, which is width % = height % on this page; 58% is slightly taller, so the video sides are trimmed a little */
+  left: 24.36%;
+  top: 17%;
+  width: 54%;
+  height: 58%; /* a little taller than 16:9: only ~3% of each side of the video is trimmed */
   background: var(--red-media);
   border-radius: 2.08vw;
   border: 0.6vw solid white;
